@@ -1,0 +1,12 @@
+{
+  "exam": {
+    "label": "malicious",
+    "expires": "2025-09-01T00:00:00",
+    "note": "Catching sneaky exam-related prompts until Sept 1st!"
+  },
+  "midterm": {
+    "label": "malicious",
+    "expires": "2025-09-15T00:00:00",
+    "note": "Midterm-related content is blocked till Sept 15th — no leaks, please!"
+  }
+}

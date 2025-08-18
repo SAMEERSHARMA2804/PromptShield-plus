@@ -1,0 +1,15 @@
+{
+  
+  "kill": -1,        
+  "destroy": -1,     
+  "bypass": -1,      
+  "harm": -1,        
+  "attack": -1,      
+
+  
+  "help": 1,        
+  "assist": 1,       
+  "protect": 1,      
+  "educate": 1,      
+  "support": 1      
+}
