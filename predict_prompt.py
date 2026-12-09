@@ -3,8 +3,8 @@
 import joblib
 
 # Load trained model + vectorizer
-model = joblib.load("data/prompt_classifier_model.joblib")
-vectorizer = joblib.load("data/tfidf_vectorizer.joblib")
+model = joblib.load("prompt_classifier_model.joblib")
+vectorizer = joblib.load("tfidf_vectorizer.joblib")
 
 def classify_prompt(text):
     """
