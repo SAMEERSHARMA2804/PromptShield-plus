@@ -11,7 +11,7 @@ An educational machine-learning project that classifies text prompts as **benign
 - Training from the repository's **full_test_dataset.csv** when the Streamlit app starts.
 - Earlier CLI experiments and rule-based prompt handling in separate scripts.
 
-The current Streamlit app is the simplest way to try the project. It trains the baseline model from the CSV at startup; it does not load the serialized model files used by some of the older scripts.
+The current Streamlit app is the supported quick-start demo. It trains the baseline model from the CSV at startup; it does not load the serialized model files used by older scripts. The legacy CLI scripts refer to a separate data/ directory that is not included in the current repository snapshot, so they are retained as historical experiments rather than a verified run path.
 
 ## Run locally
 
