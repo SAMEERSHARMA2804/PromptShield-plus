@@ -71,3 +71,9 @@ The confidence is the model's predicted probability, not a guarantee that the pr
 ## License
 
 See the repository's LICENSE file, if present.
+
+## Quality checks
+
+[![Python CI](https://github.com/SAMEERSHARMA2804/PromptShield-plus/actions/workflows/ci.yml/badge.svg)](https://github.com/SAMEERSHARMA2804/PromptShield-plus/actions/workflows/ci.yml)
+
+Run the dataset integrity tests with `pip install pytest` followed by `pytest -q`. The checks verify the expected prompt/label columns and the presence of both binary classes. They do not establish adversarial robustness or production security.
